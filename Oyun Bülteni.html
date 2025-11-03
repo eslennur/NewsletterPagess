@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hacılar - Little Nightmares III İnceleme</title>
+  <style>
+    :root {
+      --bg: #000000;
+      --card: #111;
+      --accent: #4e0043;
+      --muted: #9aa3ad;
+      --text: #e6eef6;
+      --radius: 12px;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      margin: 0;
+      padding: 40px;
+      display: flex;
+      justify-content: flex-start;
+      align-items: flex-start;
+      gap: 40px;
+    }
+
+    .main-content {
+      flex: 3;
+      max-width: 800px;
+    }
+
+    .sidebar {
+      flex: 1;
+      background: #0f0f0f;
+      border: 1px solid #222;
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: 0 0 10px rgba(255,255,255,0.05);
+      max-width: 300px;
+    }
+
+    .sidebar h3 {
+      color: var(--accent);
+      font-size: 16px;
+      margin-bottom: 10px;
+      border-bottom: 1px solid #222;
+      padding-bottom: 8px;
+    }
+
+    .sidebar p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 12px;
+      line-height: 1.5;
+    }
+
+    header.site {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .logo {
+      background: linear-gradient(90deg, var(--accent), #f08a5d);
+      color: #fff;
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+    }
+
+    .site-title {
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .site-sub {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    main.card {
+      background: #0b0b0b;
+      border-radius: var(--radius);
+      padding: 22px;
+      border: 1px solid #1a1a1a;
+      box-shadow: 0 0 20px rgba(255,255,255,0.04);
+    }
+
+    .hero img {
+      width: 100%;
+      border-radius: 8px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 26px;
+      margin: 0 0 10px;
+    }
+
+    .byline {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 14px;
+    }
+
+    .meta {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+
+    .badge {
+      background: #1a1a1a;
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .score {
+      background: linear-gradient(90deg, #1b7a93, #2aa5b2);
+      color: #fff;
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-weight: 700;
+      margin-left: auto;
+    }
+
+    article p {
+      color: #ccc;
+      line-height: 1.6;
+      margin: 0 0 12px 0;
+    }
+
+    .list {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+    }
+
+    .pill {
+      background: #1a1a1a;
+      border-radius: 999px;
+      padding: 6px 10px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    footer.note {
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: 13px;
+      border-top: 1px solid #222;
+      padding-top: 10px;
+    }
+
+    @media (max-width: 800px) {
+      body {
+        flex-direction: column;
+        padding: 20px;
+      }
+      .sidebar {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="main-content">
+    <header class="site">
+      <div class="logo">HACILAR</div>
+      <div>
+        <div class="site-title">Hacılar Oyun & İnceleme Bülteni</div>
+        <div class="site-sub">Güncel oyun haberleri ve derin incelemeler</div>
+      </div>
+    </header>
+
+    <main class="card">
+      <div class="hero">
+        <img src="https://www.turkmmo.com/wp-content/uploads/elementor/thumbs/little-nightmares-3-qbawongwx65w3lxg2wi0pw1d8bxjmibbzl14oci68w.jpg" alt="Little Nightmares III kapak görseli">
+      </div>
+
+      <h1>Little Nightmares III – İnceleme</h1>
+      <div class="byline">Eslennur Şahin — İnceleme · Yayın: Hacılar</div>
+
+      <div class="meta">
+        <div class="badge">Tür: Macera / Bulmaca</div>
+        <div class="badge">Geliştirici: Supermassive Games</div>
+        <div class="badge">Dağıtımcı: Bandai Namco</div>
+        <div class="badge">Platform: PC</div>
+        <div class="badge">Çıkış Tarihi: 10 Ekim 2025</div>
+        <div class="score">8.0</div>
+      </div>
+
+      <article>
+        <p><strong>Özet:</strong> Little Nightmares III, serinin karanlık atmosferini başarıyla taşıyan, duygusal anlar ve iyi tasarlanmış bulmacalar sunan bir deneyim. Eşli oynanış, yeni mekanlar ve karakter ekipmanları oyuna tazelik katıyor.</p>
+
+        <h3>Artılar</h3>
+        <p>Seriye sadık atmosfer, güçlü karakter tasarımları, etkileyici mekanlar ve tekrar oynanabilirliği artıran oyun içi ekipman çeşitliliği.</p>
+
+        <h3>Eksiler</h3>
+        <p>Bazı bölümlerde güvenli sulara bağlı kalma hissi, kamera sorunları ve oyun süresinin kısa hissettirmesi.</p>
+
+        <div class="list">
+          <span class="pill">Atmosfer: Korunmuş</span>
+          <span class="pill">Eşli oynanış: Var</span>
+          <span class="pill">Tekrar oynanabilirlik: Orta-İyi</span>
+        </div>
+
+        <p style="margin-top:14px;">Son Karar: Little Nightmares III, serinin DNA’sını koruyan, zaman zaman daha fazlasını bekletecek olsa da hayranlarını memnun edecek bir yapım. <strong>8.0 / Çok İyi</strong>.</p>
+      </article>
+
+      <footer class="note">
+        Not: Bu sayfa Oyungezer'de yayımlanan “Little Nightmares III – İnceleme” yazısından referans alınarak hazırlanmıştır.
+      </footer>
+    </main>
+  </div>
+
+  <aside class="sidebar">
+    <h3>Oyun Dünyasından</h3>
+    <p><strong>🎯 CS2:</strong> Bıçaklar %40 indirimde! Fırsat 5 Kasım’a kadar.</p>
+    <p><strong>🎮 Elden Ring DLC:</strong> Yeni fragman yayınlandı.</p>
+    <p><strong>🚀 Starfield:</strong> Mod desteği 2025 başında geliyor.</p>
+    <p><strong>🧩 Alan Wake II:</strong> RTX güncellemesi oyuncular tarafından beğenildi.</p>
+  </aside>
+</body>
+</html>
